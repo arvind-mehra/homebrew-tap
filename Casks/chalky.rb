@@ -2,8 +2,8 @@
 # Publish: put the generated dist/chalky.rb in the tap repo
 # arvind-mehra/homebrew-tap under Casks/chalky.rb. Users install with:  brew install --cask arvind-mehra/tap/chalky
 cask "chalky" do
-  version "0.1.0"
-  sha256 "9c2629a2a70304c11791c4806d08a322af9053119ba18e0f14e9a6be2ec7af01"
+  version "0.1.1"
+  sha256 "56eccabef136044a04acbd510dd7b6e021ec8f8f5ac54480fce3bb5e8c566fef"
 
   url "https://github.com/arvind-mehra/chalky/releases/download/v#{version}/Chalky-#{version}.zip"
   name "Chalky"
